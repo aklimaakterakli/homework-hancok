@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --font-Oswald: "Oswald", sans-serif; 
+  --font-Barlow Condensed: "Barlow Condensed", sans-serif; 
+  --color-opacity: rgba(88, 82, 82, 0.479); 
+}
